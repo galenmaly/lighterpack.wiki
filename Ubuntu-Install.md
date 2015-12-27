@@ -3,7 +3,7 @@ How to install on a Ubuntu 15.10 x64 System
 # Install Dependencies
 `sudo apt-get install git npm libkrb5-dev`
 
-**NOTE: **Link nodejs to node otherwise some npm packages might fail looking for node
+**NOTE:** Link nodejs to node otherwise some npm packages might fail looking for node
 `ln -s /usr/bin/nodejs /usr/bin/node`
 
 # Install node dependencies
