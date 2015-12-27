@@ -13,9 +13,10 @@ You can put all the packages as a one liner:
 
 # Run app.js
 * NOTE: If you're running the latest version of npm it will fail to run app.js because mongojs no longer has a connect function. The temporary fix is to update app.js. I'll do a pull request for this soon until then here's the diff:
-`-var db = require("mongojs").connect(databaseUrl, collections);`
-`+var mongojs = require('mongojs')`
-`+var db = mongojs(databaseUrl, collections);`
+`
+-var db = require("mongojs").connect(databaseUrl, collections);
++var mongojs = require('mongojs')
++var db = mongojs(databaseUrl, collections);`
 
 ## Run it
 `nodejs app.js`
